@@ -10,5 +10,5 @@
 
 5、[删除数据传输服务记录](https://github.com/yao9527/data-transport/wiki/%E5%88%A0%E9%99%A4%E4%BC%A0%E8%BE%93%E6%9C%8D%E5%8A%A1)
 
-6、[获取传输记录](https://github.com/yao9527/data-transport/wiki/%E6%95%B0%E6%8D%AE%E4%BC%A0%E8%BE%93%E8%AE%B0%E5%BD%95%E5%88%97%E8%A1%A8)
+6、[获取传输记录列表](https://github.com/yao9527/data-transport/wiki/%E6%95%B0%E6%8D%AE%E4%BC%A0%E8%BE%93%E8%AE%B0%E5%BD%95%E5%88%97%E8%A1%A8)
 
